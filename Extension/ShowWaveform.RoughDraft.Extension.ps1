@@ -24,6 +24,12 @@ $ShowWaveform,
 [string]
 $ShowWaveformMode,
 
+# Set draw mode.
+[Alias('showwaves_draw')]
+[ValidateSet("scale","full")]
+[string]
+$ShowWaveformDrawMode = 'full',
+
 # Specify the video size for the output.  Default value is 600x200
 [Alias('showwaves_size', 'ShowWavesSize')]
 [string]
